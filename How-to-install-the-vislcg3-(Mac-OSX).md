@@ -20,6 +20,7 @@ brew install boost
 
    - Download the package: http://download.icu-project.org/files/icu4c/4.8.1/icu4c-4_8_1-src.tgz (or the latest version) and decompress it:
     ``` 
+    $ curl -O http://download.icu-project.org/files/icu4c/4.8.1/icu4c-4_8_1-src.tgz
     $ gunzip -d &lt; icu4c-4_8_1-src.tgz | tar -xvf -
     ```
    - Then run:
