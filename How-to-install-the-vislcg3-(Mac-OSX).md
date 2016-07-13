@@ -1,44 +1,47 @@
 Here are the instructions to install the vislcg3 constraint grammar on a Mac.
 
+### CMAKE
 - Install CMake
 ```
 brew install cmake
 ```
 
+### Boost
 - Install Boost
 ```
 brew install boost
 ```
 
-- Install the [Xcode](https://itunes.apple.com/us/app/xcode/id448457090?mt=12) developer tools
+### XCode
+- Install the [XCode](https://itunes.apple.com/us/app/xcode/id448457090?mt=12) developer tools
 
+### ICU
 - Install **icu**. This takes a few steps:
 
-A. Download the package: http://download.icu-project.org/files/icu4c/4.8.1/icu4c-4_8_1-src.tgz (or the latest version) and decompress it:
-```
-$ gunzip -d &lt; icu4c-4_8_1-src.tgz | tar -xvf -
-```
+   - Download the package: http://download.icu-project.org/files/icu4c/4.8.1/icu4c-4_8_1-src.tgz (or the latest version) and decompress it:
+    ``` 
+    $ gunzip -d &lt; icu4c-4_8_1-src.tgz | tar -xvf -
+    ```
+   - Then run:
+    ```
+    $ cd icu/source/
+    ```
 
-Then run:
-```
-$ cd icu/source/
-```
+   - It’s a good idea to make sure the permissions are set so run:
+   ```
+   $ chmod +x runConfigureICU configure install-sh
+   ```
 
-It’s a good idea to make sure the permissions are set so run:
-```
-$ chmod +x runConfigureICU configure install-sh
-```
+   - Now run runConfigureICU like so:
+   ```
+   $ ./runConfigureICU MacOSX
+   ```
 
-B. Now run runConfigureICU like so:
-```
-$ ./runConfigureICU MacOSX
-```
-
-C. You’ll then run **make** and **sudo make install**, and you should be golden.
-```
-make
-sudo make install
-```
+   - You’ll then run **make** and **sudo make install**, and you should be golden.
+   ```
+   make
+   sudo make install
+   ```
 
 - Now it’s time to get to **vislcg3**.
 
