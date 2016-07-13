@@ -35,6 +35,10 @@ $ ./runConfigureICU MacOSX
 ```
 
 C. You’ll then run make and sudo make install, and you should be golden.
+```
+make
+sudo make install
+```
 
 - Now it’s time to get to **vislcg3**.
 
