@@ -43,34 +43,35 @@ brew install boost
    sudo make install
    ```
 
+### vislcg3
 - Now it’s time to get to **vislcg3**.
 
-A. Download the files from the svn repository:
-```
-$ svn co http://beta.visl.sdu.dk/svn/visl/tools/vislcg3/trunk vislcg3
-```
+   - Download the files from the svn repository:
+   ```
+   $ svn co http://beta.visl.sdu.dk/svn/visl/tools/vislcg3/trunk vislcg3
+   ```
 
-Then move into the main directory:
-```
-$ cd vislcg3/
-```
+   - Then move into the main directory:
+   ```
+   $ cd vislcg3/
+   ```
 
-B. Do a checkup on the install:
-```
-$ ./cmake.sh
-```
+   - Do a checkup on the install:
+   ```
+   $ ./cmake.sh
+   ```
 
-C. Run **make** and **sudo make install** to finalize this thing.
-```
-make
-sudo make intsall
-```
+   - Run **make** and **sudo make install** to finalize this thing.
+   ```
+   make
+   sudo make intsall
+   ```
 
-D. Now check to see that it’s in your path:
-```
-$ which vislcg3
-```
+   - Now check to see that it’s in your path:
+   ```
+   $ which vislcg3
+   ```
 
-And if you get a path to the binary, you’re ready to go!
+   - And if you get a path to the binary, you’re ready to go!
 
 - **[Source](http://francojc.github.io/install-vislcg3-tools-on-mac-os-x/)**
