@@ -34,7 +34,7 @@ B. Now run runConfigureICU like so:
 $ ./runConfigureICU MacOSX
 ```
 
-C. You’ll then run make and sudo make install, and you should be golden.
+C. You’ll then run **make** and **sudo make install**, and you should be golden.
 ```
 make
 sudo make install
@@ -57,7 +57,11 @@ B. Do a checkup on the install:
 $ ./cmake.sh
 ```
 
-C. Run make and sudo make install to finalize this thing.
+C. Run **make** and **sudo make install** to finalize this thing.
+```
+make
+sudo make intsall
+```
 
 D. Now check to see that it’s in your path:
 ```
